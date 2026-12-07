@@ -1,0 +1,12 @@
+{
+  "repo": "dahahe1/block-blast",
+  "tagPrefix": "s",
+  "sources": [ { "github": "dudeluther/bb-port", "ref": "a6e844333f68dca75a8c6b6d7f346b44b8a62b43", "exclude": ["^index[.]html$"] } ],
+  "add": { "index.html": "index.html" },
+  "patch": { "index.html": [
+    ["\"https://cdn.jsdelivr.net/gh/dudeluther/bb-port@main/assets/\";", "new URL(\"assets/\", document.baseURI).href;"],
+    ["\"https://raw.githubusercontent.com/dudeluther/bb-port/main/assets/\";", "new URL(\"assets/\", document.baseURI).href;"]
+  ] },
+  "pages": ["index.html"],
+  "home": []
+}
